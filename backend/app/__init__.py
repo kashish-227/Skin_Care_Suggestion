@@ -1,0 +1,2 @@
+# SkinMatch AI Application Package
+
